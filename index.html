@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>Olivier Redon</title>
+  </head>
+  <body id="BG_1665158250261_42749">
+   <nav>
+      <div class="logo"></div>
+      <label for="btn" class="icon"> <span class="fa fa-bars"></span> </label>
+      <input id="btn" type="checkbox">
+      <ul>
+        <li><a href="https://labrousse43.github.io/o.redon/pages/cv/index.htm">CV
+            - Sportif </a></li>
+        <li><a href="https://labrousse43.github.io/o.redon/pages/tableur/index.htm">Les
+            Tableurs </a></li>
+        <li><a href="https://labrousse43.github.io/o.redon/pages/jeu/index.htm">Jeu
+            Société </a></li>
+        <li><a href="https://labrousse43.github.io/o.redon/pages/contact/index.htm">Contact
+            </a></li>
+      </ul>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+  // Création du containeur de script qui ajouter Particles.JS à votre site
+  let partJS=document.createElement('script');
+  partJS.setAttribute('src', 'https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js');
+  partJS.addEventListener('load', launchParticules);
+  document.body.appendChild(partJS);
+  // Création du conteneur qui recevera les flocons de neige
+  let snowJS=document.createElement('div');
+  snowJS.setAttribute('id', 'snow-js');
+  snowJS.setAttribute('style', 'position: absolute;width: 100%;height: 100%;z-index: -1;top:0px;');
+  document.body.appendChild(snowJS);
+  // Lancement des particules, avec Particles.JS
+  function launchParticules()
+  {
+        particlesJS("snow-js", {
+    particles: {
+      number: {
+        value: 52, // Réglez ici la quantité de flocons qui tombera
+        density: {
+          enable: true
+        }
+      },
+      color: {
+        value: "#fff" // Réglez ici la couleur
+      },
+      shape: {
+        type: "circle",
+        stroke: {
+          width: 0,
+          color: "#000000"
+        },
+        polygon: {
+          nb_sides: 5
+        }
+      },
+      opacity: {
+        value: 0.5,
+        random: true,
+        anim: {
+          enable: false,
+          speed: 1, // Réglez ici la vitesse des flocons
+          opacity_min: 0.1,
+          sync: false
+        }
+      },
+      size: {
+        value: 5,
+        random: true,
+        anim: {
+          enable: false,
+          speed: 40,
+          size_min: 0.1,
+          sync: false
+        }
+      },
+      line_linked: {
+        enable: false,
+        distance: 500,
+        color: "#ffffff",
+        opacity: 0.4,
+        width: 2
+      },
+      move: {
+        enable: true,
+        speed: 1.5,
+        direction: "bottom",
+        random: false,
+        straight: false,
+        out_mode: "out",
+        bounce: false,
+        attract: {
+          enable: false,
+          rotateX: 600,
+          rotateY: 1200
+        }
+      }
+    },
+    interactivity: {
+      detect_on: "canvas",
+      events: {
+        onhover: {
+          enable: false,
+          mode: "bubble"
+        },
+        resize: true
+      }
+    },
+    retina_detect: true
+  });
+  }
+});
+    </script>
+  </body>
+</html>
